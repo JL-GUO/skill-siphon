@@ -4,7 +4,7 @@ description: 'Use when 用户希望从优秀或热门 skill 中学习某领域�
 license: MIT
 metadata:
   author: jlguo
-  version: "1.0.2"
+  version: "1.0.3"
 ---
 
 # 吸星大法 · Skill Siphon
