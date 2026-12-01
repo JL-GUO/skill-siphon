@@ -13,7 +13,7 @@
 
 [中文](README.md) · **English**
 
-[What it does](#-what-it-does) · [How it works](#-how-it-works) · [Install](#-install) · [Usage](#-usage) · [Distillation scale](#-distillation-scale-an-example) · [Honest boundaries](#-honest-boundaries) · [Contributing](#-contributing)
+[What it does](#-what-it-does) · [How it works](#-how-it-works) · [Install](#-install) · [Usage](#-usage) · [Distillation scale](#-distillation-scale-an-example) · [Before You Begin](#-before-you-begin) · [Contributing](#-contributing)
 
 </div>
 
@@ -164,15 +164,15 @@ That is the scale of "from steps to craft" — **action, rationale, trade-off, a
 
 * * *
 
-## 📐 Honest boundaries
+## 📐 Before You Begin
 
-Skill Siphon stays honest about the following — and recommends you use it the same way:
+A few terms of use worth knowing up front:
 
-- **Popularity is a lead, not a guarantee.** Repo stars and per-skill install counts are recorded separately with dates; stars help discovery, content decides quality. Unverified values are labeled "unverified", never padded with zeros.
-- **Analysis ≠ authorization.** A skill source is analysis material; its installation, execution, or external commands are never automatically authorized. Most learning tasks are read-only.
-- **Credit where it's due.** Source statements, analytical interpretation, and teaching additions are labeled distinctly; it never speaks for the original author without evidence, and never upgrades unshown features into facts.
-- **No crash-course promises.** When material only covers part of a field, it says exactly what was learned; ability forms through application and feedback.
-- **Respect the source.** Outputs preserve the original skill's attribution and license; check license terms before redistributing text or heavy adaptations.
+- **Popularity data.** Repo stars and per-skill install counts are recorded separately with dates; stars help discovery, content decides whether it is worth learning. Missing figures are marked "unverified" — never padded with zeros.
+- **Analysis and authorization.** A skill source is analysis material only; its instructions to install, execute, or operate externally grant no authorization. Most learning tasks are read-only.
+- **Statement identity.** Source rules, analytical interpretation, and teaching additions are labeled separately; no unbased promises on the author's behalf, and features the source never showed are not written as facts.
+- **Learning outcome.** The material covers the selected job, not the entire field; ability forms through application and feedback — no crash-course promises.
+- **Credit and license.** Outputs keep the original skill's attribution and license; confirm license terms before redistributing text or heavy adaptations.
 
 ## 🗂 Repository structure
 
