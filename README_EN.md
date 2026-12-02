@@ -9,6 +9,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-8B7CF6?style=flat-square&labelColor=221440)](LICENSE)
 [![Agent Skills](https://img.shields.io/badge/Agent_Skills-Compatible-brightgreen?style=flat-square&labelColor=221440)](https://agentskills.io)
 [![Runtime](https://img.shields.io/badge/Runtime-Multi--Runtime-blue?style=flat-square&labelColor=221440)](#-install)
+![偷师学艺](https://img.shields.io/badge/%E5%81%B7%E5%B8%88%E5%AD%A6%E8%89%BA-%E5%AD%A6%E6%88%90%E6%9C%AC%E4%BA%8B-F6C453?style=flat-square&labelColor=12233D)
 [![Stars](https://img.shields.io/github/stars/JL-GUO/skill-siphon?style=social)](https://github.com/JL-GUO/skill-siphon/stargazers)
 
 [中文](README.md) · **English**
