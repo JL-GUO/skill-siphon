@@ -8,17 +8,13 @@
 
 ## 发现候选
 
-优先使用当前可用的联网检索或 GitHub 连接器：
+三条检索路径按分工使用：
 
-1. 查 skills.sh 的相关目录、搜索结果及榜单，定位具体 skill 页面。
-2. 在 GitHub 检索相关仓库和 SKILL.md，例如“主题 + agent skill / SKILL.md”，核对源仓库与实际技能路径。
-3. 对与目标有关的结果，查看真实星数、更新记录及源文档。浏览器结果不显示星数时，可用公开 GitHub API 的仓库接口读取 stargazers_count 与 pushed_at；不可据搜索摘要推算精确值。
+1. **skills.sh 目录（默认）**：查相关目录、搜索结果及榜单，定位具体 skill 页面。
+2. **GitHub（核实星数，或 skills.sh 无结果时补搜）**：检索相关仓库和 SKILL.md，例如“主题 + agent skill / SKILL.md”，核对源仓库与实际技能路径，并查看真实星数、更新记录及源文档。浏览器结果不显示星数时，用公开 GitHub API 的仓库接口读取 stargazers_count 与 pushed_at；不可据搜索摘要推算精确值。
+3. **npx skills find <任务关键词>（仅当环境已有 Skills CLI）**：首次 npx 可能下载运行 CLI，服从环境的执行与网络权限；无 CLI 时直接用网页检索。
 
-如已具备 Skills CLI，也可用官方命令检索：
-
-    npx skills find <任务关键词>
-
-该命令是可选路线；首次 npx 可能下载运行 CLI，服从环境的执行与网络权限。无 CLI 时使用网页检索，不为本次学习强制安装工具。无需运行 skills add：选择学习源与安装技能是不同操作。
+任何情况下都不为本次学习强制安装工具。无需运行 skills add：选择学习源与安装技能是不同操作。
 
 ## 核对并排序
 
