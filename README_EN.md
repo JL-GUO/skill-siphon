@@ -55,11 +55,11 @@ Give it a **learning goal** and it gathers credible skills in that field, presen
 | Phase | Key question | Module |
 |---|---|---|
 | 1️⃣ Choose the source | Learn from whom, and why this one? | [find_skills.md](references/find_skills.md) |
-| 2️⃣ Read where the craft lives | Which files, branches, and exceptions hold the real knowledge? | SKILL.md, §2 |
+| 2️⃣ Read where the craft lives | Which files, branches, and exceptions hold the real knowledge? | [SKILL.md, §2](SKILL.md#二读到经验真正成立的位置) |
 | 3️⃣ Distill the core experience | What changes action? Are trade-offs preserved? | [distillation.md](references/distillation.md) |
 | 4️⃣ Make it learnable | Are terms explained? Does the case walk all the way through? | [teaching.md](references/teaching.md) |
 | 5️⃣ Produce three files | What to learn, how to practice, where it came from | [deliverables.md](references/deliverables.md) |
-| 6️⃣ Review & deliver | Sources traceable? Reader can act? Files usable? | SKILL.md, §6 |
+| 6️⃣ Review & deliver | Sources traceable? Reader can act? Files usable? | [SKILL.md, §6](SKILL.md#六逐项检查并交付) |
 
 ## 📦 Deliverables
 
