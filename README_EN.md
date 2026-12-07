@@ -14,7 +14,7 @@
 
 [中文](README.md) · **English**
 
-[What it does](#-what-it-does) · [How it works](#-how-it-works) · [Install](#-install) · [Usage](#-usage) · [Distillation scale](#-distillation-scale-an-example) · [Before You Begin](#-before-you-begin) · [Contributing](#-contributing)
+[What it does](#-what-it-does) · [How it works](#-how-it-works) · [Install](#-install) · [Usage](#-usage) · [Distillation scale example](#-distillation-scale-example) · [Before You Begin](#-before-you-begin) · [Contributing](#-contributing)
 
 </div>
 
@@ -145,7 +145,7 @@ You     ❯ The last example was too specialized — explain the same insight
 
 **Interaction rules**: given only a field, it shows candidates and waits for your choice; given a specific skill, it reads and distills immediately. When offline, it degrades honestly instead of pretending to show a live trending list.
 
-## 🌰 Distillation scale: an example
+## 🌰 Distillation scale example
 
 A one-line rule from a source skill: *"Check whether the gain comes from the new module; run ablation experiments when necessary."*
 
