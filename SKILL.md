@@ -4,6 +4,7 @@ description: '适用于「我想学某领域」「找高星 skill 带我学」�
 license: MIT
 metadata:
   author: jlguo
+  repository: https://github.com/JL-GUO/skill-siphon
   version: "1.0.7"
 ---
 
